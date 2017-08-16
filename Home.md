@@ -1,4 +1,6 @@
-My name is Benjamin J. Theisen and I have been disappointed by the lack of freely available professional resources in ABA since 2006. Universities have great resources but companies are different. Business contingencies promote quantity over quality. I have an MBA, just finished my PhD coursework in 2017 summer, and was a clinical director, so this is a problem I know very well. In 2014-2016, I delivered supervision and ethics CEUs for 500 behavior analysts in small groups and they talked about the problems at their workplaces. It turned out the problem was worse than I realized. 
+Note: This write-up is really rough and needs attention.
+
+There is a lack of freely available professional resources in ABA since 2006. Universities have great resources but companies are different. Business contingencies promote quantity over quality. I have an MBA, just finished my PhD coursework in 2017 summer, and was a clinical director, so this is a problem I know very well. In 2014-2016, I delivered supervision and ethics CEUs for 500 behavior analysts in small groups and they talked about the problems at their workplaces. It turned out the problem was worse than I realized. 
 
 Business contingencies, such as how ABA companies are allowed to provide the 40-Hour Technician Credential Certificate, are characteristic of the emergency need for autism services. In a university, the emphasis is quality over quantity. Business contingencies emphasize quantity. I don't like that. 
 
